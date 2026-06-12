@@ -43,17 +43,6 @@ We build software for product teams and agencies that need senior engineering de
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-14181F?style=flat-square&logo=postgresql&logoColor=white)
 ![Tailwind](https://img.shields.io/badge/Tailwind-14181F?style=flat-square&logo=tailwindcss&logoColor=white)
 
-## Selected Work
-
-**Amazon.co.za Marketplace Integration — ShoppingFeeder**
-Built the first merchant-to-Amazon.co.za connector at the marketplace's South African launch, alongside a Takealot feed pipeline. No documentation, no prior art. Now in production across ShoppingFeeder's merchant base.
-
-**IoT Sensor Data Platform — Netherlands construction tech**
-Real-time vibration and noise monitoring for active construction sites across Europe. Django/DRF API layer, RxJS streaming pipelines, ElasticSearch indexing. Ongoing contract.
-
-**Internal Portal Suite — South African fintech**
-Payments, collections, verifications, recoveries, and fulfilment portals. React 16 to React 19 migration, FastAPI, BigQuery pipelines, open-source Zendesk replacement. Live in production.
-
 ---
 
 ## Working With Us
